@@ -1,0 +1,9 @@
+flask
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+alembic
+jinja2
+python-multipart
+pydantic
